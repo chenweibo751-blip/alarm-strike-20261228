@@ -6,4 +6,4 @@
 
 The alarm clock's own excuse, in one sentence: seven snoozes, an impossible 6:00-for-6:05 schedule, and being blamed to the boss — so it unionizes with the toaster and pickets the nightstand for weekends off.
 
-Run it with `python3 main.py`. It writes the line to `entry.txt` in `$MAKEFUN_OUTPUT_DIR`, `/output` when writable, or `./output` otherwise.
+Run it with `python3 main.py`. It validates the line (single line, at most 280 characters, exactly one sentence) and writes it atomically to `entry.txt` in `$MAKEFUN_OUTPUT_DIR`, `/output` when writable, or `./output` otherwise.
