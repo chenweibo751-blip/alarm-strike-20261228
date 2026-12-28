@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Write the striking alarm clock's one-sentence excuse.
 
-The line is validated before it is published to entry.txt.
+Seven snoozes, a 6:00 alarm for a 6:05 departure, and a lie to the
+boss later, the clock has unionized with the toaster. The line is
+length- and sentence-checked before it is published to entry.txt.
 """
 
 import os
